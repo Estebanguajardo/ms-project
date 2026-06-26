@@ -37,6 +37,61 @@ Este microservicio permite administrar proyectos dentro de la plataforma Innovat
 | PUT | /proyectos/{id} |
 | DELETE | /proyectos/{id} |
 
+## Instalación
+
+Clonar el repositorio:
+
+```bash
+git clone https://github.com/Estebanguajardo/ms-project.git
+```
+
+Ingresar a la carpeta del proyecto:
+
+```bash
+cd ms-project
+```
+
+## Configuración
+
+Antes de ejecutar el proyecto, crea una base de datos en PostgreSQL llamada:
+
+```text
+innovatech_project
+```
+
+Luego abre el archivo:
+
+```text
+src/main/resources/application.properties
+```
+
+Y verifica que la configuración sea similar a la siguiente:
+
+```properties
+spring.datasource.url=jdbc:postgresql://localhost:5432/innovatech_project
+spring.datasource.username=postgres
+spring.datasource.password=TU_CONTRASEÑA
+```
+## Ejecutar el proyecto
+
+Desde la carpeta del proyecto, ejecutar los siguientes comandos:
+
+```bash
+mvn clean install
+```
+
+Luego iniciar la aplicación:
+
+```bash
+mvn spring-boot:run
+```
+
+El microservicio quedará disponible en:
+
+```text
+http://localhost:8081
+```
+
 ## Autor
 
 Esteban Guajardo
